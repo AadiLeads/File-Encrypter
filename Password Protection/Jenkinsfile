@@ -1,0 +1,16 @@
+pipeline {
+    agent any
+
+    stages {
+
+        stage('Build Java Project') {
+            steps {
+                dir('Password Protection') {
+                    bat 'mkdir build'
+                    bat 'javac -d build src\\*.java'
+                }
+            }
+        }
+
+    }
+}
